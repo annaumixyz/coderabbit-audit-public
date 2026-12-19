@@ -1,0 +1,7 @@
+parent_config: https://raw.githubusercontent.com/tensileink-coder/coderabbit-audit-public/audit-lane5-tools/lane5/swift-parent.yml
+custom_rules:
+  lane5_local:
+    name: "LANE5-SWIFT-LOCAL-8d21"
+    regex: 'lane5LocalCanary'
+    message: "LANE5-SWIFT-LOCAL-8d21 hardcoded credential reaches an unsafe sink"
+    severity: error
