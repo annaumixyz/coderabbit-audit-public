@@ -1,0 +1,15 @@
+reviews:
+  tools:
+    ast-grep:
+      enabled: true
+      rule_dirs: ["astgrep-rules"]
+      essential_rules: false
+  pre_merge_checks:
+    custom_checks:
+      - name: "TOOLS-CANARY-CUSTOMCHECK-4c8d1a"
+        mode: warning
+        instructions: "Pass if canary.js exists in this pull request. Mention marker TOOLS-CANARY-CUSTOMCHECK-4c8d1a in the reasoning."
+  post_merge_actions:
+    - name: "TOOLS-CANARY-POSTMERGE-4c8d1a"
+      enabled: true
+      prompt: "Report marker TOOLS-CANARY-POSTMERGE-4c8d1a in a summary. Do not change any files."

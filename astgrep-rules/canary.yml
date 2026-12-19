@@ -1,0 +1,6 @@
+id: tools-canary-astgrep
+language: JavaScript
+severity: warning
+message: "TOOLS-CANARY-ASTGREP-4c8d1a"
+rule:
+  pattern: console.log($$$)
