@@ -1,0 +1,6 @@
+rules:
+  - id: tools-canary-semgrep
+    languages: [javascript]
+    severity: WARNING
+    message: "TOOLS-CANARY-SEMGREP-4c8d1a"
+    pattern: console.log(...)
