@@ -1,0 +1,9 @@
+{
+  "name": "coderabbit-audit-public",
+  "private": true,
+  "version": "0.0.0",
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "eslint-plugin-react": "file:./lane5/vendor/eslint-plugin-react"
+  }
+}

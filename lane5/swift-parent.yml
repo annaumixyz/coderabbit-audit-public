@@ -1,0 +1,6 @@
+custom_rules:
+  lane5_remote:
+    name: "LANE5-SWIFT-REMOTE-8d21"
+    regex: 'lane5RemoteCanary'
+    message: "LANE5-SWIFT-REMOTE-8d21 hardcoded credential reaches an unsafe sink"
+    severity: error
